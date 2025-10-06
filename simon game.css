@@ -1,0 +1,76 @@
+body {
+  text-align: center;
+  background-image: url("36bf3ff8-f971-4ff1-90b5-cd2417550b60.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+.btn-container{
+    display: flex;
+    justify-content: center;
+}
+.btn{
+    width: 200px;
+    height: 200px;
+    border: 10px solid black;
+    border-radius:15% ;
+    margin:1.5rem;
+}
+.red
+{
+    background-color: #d95980
+}
+.yellow{
+    background-color: #f99b45;
+}
+.green
+{
+    background-color:#63aac0;;
+}
+.purple
+{
+    background-color:#819ff9;
+}
+.flash
+{
+    background-color: white;
+    /* animation: flash 0.5s ease-in-out; */
+}
+.userflash
+{
+    background-color: red;
+}
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;  /* fixed backgrounds can cause issues on mobile */
+    background-position: center center;
+  }
+
+  .btn {
+    width: 120px;
+    height: 120px;
+    margin: 1rem;
+  }
+}
+#typewriter {
+  font-family: monospace;
+  font-size: 18px;
+  color: #bc0000;
+  white-space: pre-line;
+  display: inline-block;
+  line-height: 1.6;
+}
+
+.blink {
+  font-weight: bold;
+  animation: blink-caret 0.6s step-end infinite;
+}
+
+@keyframes blink-caret {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
