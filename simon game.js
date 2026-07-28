@@ -11,6 +11,7 @@ document.addEventListener("keypress",function(){
     console.log("game is started");
     started=true;
     levelup();
+    playSound();
     }
 });
 let h2=document.querySelector("h2");
@@ -80,6 +81,7 @@ function reset(){
 }
 
 function playSound() {
-  let audio = new Audio("sounds/" + "button-305770.mp3");
-  audio.play();
- }
+  const audio = new Audio("button-305770.mp3");
+  audio.currentTime = 0;   // restart if already playing
+  audio.play().catch(e => console.log("Audio play failed:", e));
+}

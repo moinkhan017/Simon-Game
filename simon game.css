@@ -1,14 +1,20 @@
 body {
   text-align: center;
-  background-image: url("36bf3ff8-f971-4ff1-90b5-cd2417550b60.jpeg");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-attachment: fixed;
+
+  background-image:
+    linear-gradient(to right,
+    rgba(235, 10, 10, 0.395),
+    rgba(51,22,22,0.800)),
+    url("/brain.jpg");
+
+
+  background-position:center;
   overflow-x: hidden;
+  background-repeat: no-repeat;
   margin: 0;
   padding: 0;
 }
+
 .btn-container{
     display: flex;
     justify-content: center;
